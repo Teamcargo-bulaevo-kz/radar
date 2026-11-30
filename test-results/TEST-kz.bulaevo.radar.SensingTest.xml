@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="kz.bulaevo.radar.SensingTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:18:23" hostname="runnervm3lb7s" time="0.547">
+  <properties/>
+  <testcase name="pulseFromHeartSounds" classname="kz.bulaevo.radar.SensingTest" time="0.075"/>
+  <testcase name="vibrationPeak" classname="kz.bulaevo.radar.SensingTest" time="0.001"/>
+  <testcase name="noPulseGivesLowConfidence" classname="kz.bulaevo.radar.SensingTest" time="0.001"/>
+  <testcase name="magnifierAmplifiesTinyChanges" classname="kz.bulaevo.radar.SensingTest" time="0.002"/>
+  <testcase name="magneticMapFindsWire" classname="kz.bulaevo.radar.SensingTest" time="0.002"/>
+  <testcase name="pulseFromCameraSignal" classname="kz.bulaevo.radar.SensingTest" time="0.003"/>
+  <testcase name="lampFlickerFrequency" classname="kz.bulaevo.radar.SensingTest" time="0.342"/>
+  <testcase name="steadyLightHasNoFlicker" classname="kz.bulaevo.radar.SensingTest" time="0.118"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

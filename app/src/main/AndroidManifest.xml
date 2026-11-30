@@ -34,5 +34,19 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- Frend Connect: голосовые команды этого приложения для ассистента Frend -->
+        <activity
+            android:name=".FrendConnectActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="com.frend.action.COMMAND" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.frend.capabilities" android:value='[{"command":"open","title":"Открыть «Радар»","ui":true,"phrases":["открой радар","запусти радар"]},{"command":"scan","title":"Включить сонар","ui":true,"phrases":["включи сонар","запусти сонар","включи радар","просканируй вокруг","радар сканируй"]},{"command":"map","title":"Радар: вкладка «Карта»","ui":true,"phrases":["радар карта","открой карта в радаре"]},{"command":"range","title":"Радар: вкладка «Дальномер»","ui":true,"phrases":["радар дальномер","открой дальномер в радаре"]},{"command":"walk","title":"Радар: вкладка «Прогулка»","ui":true,"phrases":["радар прогулка","открой прогулка в радаре"]},{"command":"motion","title":"Радар: вкладка «Движение»","ui":true,"phrases":["радар движение","открой движение в радаре"]},{"command":"spectrum","title":"Радар: вкладка «Спектр»","ui":true,"phrases":["радар спектр","открой спектр в радаре"]},{"command":"camera","title":"Радар: вкладка «Камера»","ui":true,"phrases":["радар камера","открой камера в радаре"]}]' />
+            <meta-data android:name="com.frend.about" android:value="Радар — звуковой сканер: телефон как сонар, динамик излучает тихий ультразвук и по эху строит картину вокруг." />
+        </activity>
     </application>
 </manifest>
